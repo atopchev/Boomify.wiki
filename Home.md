@@ -39,6 +39,11 @@ playlist_song_mapping
 playlist_id
 song_id
 
+---------------------
+my_followers
+---------------------
+my_user_id
+follower_user_id
 
 
 
