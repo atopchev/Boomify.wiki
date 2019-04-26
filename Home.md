@@ -1,3 +1,10 @@
+# Schema:
+------------
+***
+
+
+
+
 Welcome to the Boomify wiki!
 
 -----------
