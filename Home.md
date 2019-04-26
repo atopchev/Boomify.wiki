@@ -1,16 +1,9 @@
-# Schema:
-------------
-***
-
-
-
-
 Welcome to the Boomify wiki!
 
 -----------
 Users
 -----------
-id | username | password_digest | session_token | img_url
+id | username | password_digest | session_token | profile_img_url
 
 -----------
 songs
@@ -19,7 +12,7 @@ id
 name
 artist_id
 album_id
-year
+length
 
 -------------
 favorited_songs
@@ -31,7 +24,9 @@ song_id
 albums
 ------------
 id
+name
 artist_id
+year
 
 ------------
 playlists
