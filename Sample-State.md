@@ -63,6 +63,8 @@
          my_user_id: 1,
          follower_user_id: 1
          }
-    }
+    },
+    current_user : curr_username_here,
+    session : {}
 }
      
