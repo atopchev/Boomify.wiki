@@ -1,51 +1,63 @@
-Welcome to the Boomify wiki!
 
------------
 Users
------------
-id | username | password_digest | session_token | profile_img_url
+-
+| column name  | data type | details |
+| ------------- | ------------- | ----|
+| id | integer | index |
+| username | string | index |
+| password_digest | string | index |
+| session_token | string | index | 
 
------------
-songs
------------
-id
-name
-artist_id
-album_id
-length
+Songs
+-
+| column name  | data type | details |
+| ------------- | ------------- | ----|
+| id | integer |  index |
+| name | string |   |
+| artist_id | integer |  index |
+| album_id | integer | index | 
+| length | string |  | 
 
--------------
-favorited_songs
---------------
-user_id
-song_id
+Favorited Songs
+-
+| column name  | data type | details |
+| ------------- | ------------- | ----|
+| song_id | integer |  index |
+| user_id | string |  index |
+ 
 
-------------
-albums
-------------
-id
-name
-artist_id
-year
+Albums
+-
+| column name  | data type | details |
+| ------------- | ------------- | ----|
+| id | integer |  index |
+| name | string |   |
+| artist_id | integer |  index |
+| year | integer | | 
 
-------------
-playlists
-------------
-id
-name
-user_id
 
-----------------------
-playlist_song_mapping
-----------------------
-playlist_id
-song_id
+Playlists
+-
+| column name  | data type | details |
+| ------------- | ------------- | ----|
+| id | integer |  index |
+| name | string |  |
+| user_id | integer |  index |
 
----------------------
-my_followers
----------------------
-my_user_id
-follower_user_id
+Playlist Songs Mapping
+-
+| column name  | data type | details |
+| ------------- | ------------- | ----|
+| playlist_id | integer |  index |
+| song_id | integer |  index |
+
+My Follows
+-
+| column name  | data type | details |
+| ------------- | ------------- | ----|
+| my_user_id | integer |  index |
+| follower_user_id | integer |  index |
+
 
 
 
