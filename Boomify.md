@@ -1,10 +1,10 @@
-Welcome to boomify wiki!
+# Welcome to boomify wiki!
 
-# Proposal
 
-[boomify Live] ()
+## Proposal
 
-+ [MVP List] (https://github.com/atopchev/Boomify/MVP-List)
+
++ [MVP List](https://github.com/atopchev/Boomify/MVP-List)
 + [Schema](https://github.com/atopchev/Boomify/wiki)
 + [Sample State](https://github.com/atopchev/Boomify/wiki/Sample-State)
-+ [Routes] (https://github.com/atopchev/Boomify/wiki/Routes)
++ [Routes](https://github.com/atopchev/Boomify/wiki/Routes)
