@@ -1,4 +1,4 @@
-```json
+```json:
 {
  entities: {
     users: {
@@ -26,8 +26,8 @@
          length: "1:23" 
          }
     },
-    favorited_songs: {                                         # ??? 
-      1: {                                                     # ? 
+    favorited_songs: {                                        
+      1: {                                                   
          user_id: 1, 
          song_id: [ 1 , 2 , 5, 9 ]
          }
@@ -68,4 +68,4 @@
     current_user : curr_username_here,
     session : {}
 }
-```   
+``` 
