@@ -1,3 +1,4 @@
+```json
 {
  entities: {
     users: {
@@ -67,4 +68,4 @@
     current_user : curr_username_here,
     session : {}
 }
-     
+```   
