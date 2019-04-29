@@ -1,8 +1,4 @@
-# Welcome to boomify wiki!
-
-
-## Proposal
-
+## Spotify Clone Proposal
 
 + [MVP List](https://github.com/atopchev/Boomify/MVP-List)
 + [Schema](https://github.com/atopchev/Boomify/wiki)
