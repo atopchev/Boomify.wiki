@@ -14,7 +14,7 @@ _**songs**_
 + GET /api/songs/:id - returns a single song
 
 _**playlists**_
-   + GET /api/playlists - returns relevant playlists (filtered by data/params)
+   + GET /api/playlists - returns relevant playlists
    * GET /api/playlists/:id - returns single playlist
    + POST /api/playlists - creates a new playlist
    + PATCH /api/playlists/:id - edit a playlist
