@@ -26,7 +26,7 @@
          length: "1:23" 
          }
     },
-    favoritedSongs: {                                        
+    favorites: {                                        
       1: {                                                   
          userId: 1, 
          songId: [ 1 , 2 , 5, 9 ]
