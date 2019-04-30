@@ -5,5 +5,5 @@ Welcome to the Boomify wiki!
 + [MVP List](https://github.com/atopchev/Boomify/wiki/MVP-List)
 + [Schema](https://github.com/atopchev/Boomify/wiki/Schema)
 + [Sample State](https://github.com/atopchev/Boomify/wiki/Sample-State)
-+ [Backend Routes](https://github.com/atopchev/Boomify/wiki/Routes)
++ [Backend Routes](https://github.com/atopchev/Boomify/wiki/Backend-Routes---Rails)
 + [Frontend Routes](https://github.com/atopchev/Boomify/wiki/Frontend-Routes)
