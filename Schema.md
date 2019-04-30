@@ -72,6 +72,7 @@
 ---
 | column name  | data type | details |
 | ------------- | ------------- | ----|
+| `id` | integer | not null, primary key, index |
 | `playlist_id` | integer |  index, not null, foreign key |
 | `song_id` | integer |  index, foreign key |
 
@@ -84,6 +85,7 @@
 -
 | column name  | data type | details |
 | ------------- | ------------- | ----|
+| `id` | integer | not null, primary key, index |
 | `my_user_id` | integer |  index, not null, foreign key |
 | `follower_user_id` | integer |  index, not null, foreign key |
 
