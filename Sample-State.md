@@ -61,8 +61,8 @@
     }
     myFollowers: {
       1: {
-         myUserId: 1,
-         followerUserId: 1
+         followeeId: 1,
+         followerId: 1
          }
     },
     session: {
