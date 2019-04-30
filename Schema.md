@@ -4,10 +4,10 @@
 | column name  | data type | details |
 | ------------- | ------------- | ----|
 | `id` | integer | primary key, index, not null |
-| `username` | string | unique, not null |
+| `username` | string | unique, not null, index |
 | `email` | string | index, unique, not null |
 | `password_digest` | string | index, not null |
-| `session_token` | string | index | 
+| `session_token` | string | index, unique | 
 
 - a `user` has many people they follow (`my_follows`)
 - a `user` has many followers (`my_follows`)
@@ -65,7 +65,7 @@
 | `id` | integer |  index, primary key |
 | `name` | string | not null |
 | `user_id` | integer |  index, not null, foreign key |
-
+* `[ name, user_id] unique: true`
 * `user_id` references the `user` table
 - A `playlist` belongs to a `user`
 - A `playlist` has many `song_mappings`
@@ -77,7 +77,7 @@
 | `id` | integer | not null, primary key, index |
 | `playlist_id` | integer |  index, not null, foreign key |
 | `song_id` | integer |  index, foreign key |
-
+* `[ song_id, playlist_id] unique: true`
 * `playlist_id` references the `playlist` table
 * `song_id` references the `song` table
 - a `song_mapping` belongs to a `playlist`
@@ -88,12 +88,12 @@
 | column name  | data type | details |
 | ------------- | ------------- | ----|
 | `id` | integer | not null, primary key, index |
-| `my_user_id` | integer |  index, not null, foreign key |
-| `follower_user_id` | integer |  index, not null, foreign key |
-
-* `my_user_id` references the `user` table
-* `follower_user_id` references the `user` table
+| `followee_id` | integer |  index, not null, foreign key |
+| `follower_id` | integer |  index, not null, foreign key |
+* `[ followee_id, follower_id] unique: true`
+* `folowee_id` references the `user` table
+* `follower_id` references the `user` table
 - `my_follows` belongs to a `user`
-- `follower_user_id` belongs to a `user`
+- `follower_id` belongs to a `user`
 
 
