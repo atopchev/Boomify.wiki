@@ -30,6 +30,6 @@
    + Logged in users can follow (i.e. favorite) songs
    + Logged in users can follow playlists 
 
-### 6. Production README [est 0.5 day]
+### 7. Production README [est 0.5 day]
 
 
