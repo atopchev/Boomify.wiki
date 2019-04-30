@@ -2,13 +2,14 @@
 _**users**_
  * GET /api/users - returns user info
  * POST /api/users - sign up a new user
- * session
+ 
+_**session**_
  * POST /api/session - log in
  * DELETE /api/session - log out
- * albums
+
+_**albums**_
  * GET /api/albums - returns all albums
  * GET /api/:album_id/:song_id - returns a song of an album
-
 
 _**songs**_
 + GET /api/songs - returns all songs
@@ -23,7 +24,7 @@ _**playlists**_
    + DELETE /api/playlists/:id - remove a playlist
 
 
-_**playlist_song_mapping**_
+_**song_mappings**_
 + POST /api/playlist_song_mapping - adds song to playlist
 + DELETE /api/playlist_song_mapping/:id - remove song from playlist
 
