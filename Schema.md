@@ -8,6 +8,12 @@
 | `password_digest` | string | index, not null |
 | `session_token` | string | index | 
 
+- a `user` has many people they follow (`my_follows`)
+- a `user` has many followers (`my_follows`)
+- a `user` has many `playlists`
+- a `user` has many songs they've favorited (`favorites`)
+
+
 `songs`
 -
 | column name  | data type | details |
@@ -20,8 +26,12 @@
 
 * `artist_id` references the `artist` table
 * `album_id` references the `album` table
+* A `song` belongs to an artist and an album
+* A `song` has many `favorites`
+- A `song` has many `song_mappings`
 
-`favorited_songs`
+
+`favorites`
 -
 | column name  | data type | details |
 | ------------- | ------------- | ----|
@@ -30,6 +40,7 @@
  
 * `song_id` references the `song` table
 * `user_id` references the `user` table
+- a `favorite` belongs to a song and a user.
 
 `albums`
 -
@@ -41,6 +52,9 @@
 | `year` | integer | | 
 
 * `artist_id` references the `artist` table
+- An `album` belongs to an `artist` 
+* An `album` has many `songs`
+
 
 `playlists`
 -
@@ -51,9 +65,11 @@
 | `user_id` | integer |  index, not null, foreign key |
 
 * `user_id` references the `user` table
+- A `playlist` belongs to a `user`
+- A `playlist` has many `song_mappings`
 
-`playlist_song_mapping`
--
+`song_mapping`
+---
 | column name  | data type | details |
 | ------------- | ------------- | ----|
 | `playlist_id` | integer |  index, not null, foreign key |
@@ -61,6 +77,8 @@
 
 * `playlist_id` references the `playlist` table
 * `song_id` references the `song` table
+- a `song_mapping` belongs to a `playlist`
+- `song_mapping` belongs to a `song`
 
 `my_follows`
 -
@@ -71,6 +89,7 @@
 
 * `my_user_id` references the `user` table
 * `follower_user_id` references the `user` table
-
+- `my_follows` belongs to a `user`
+- `follower_user_id` belongs to a `user`
 
 
