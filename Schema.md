@@ -35,6 +35,7 @@
 -
 | column name  | data type | details |
 | ------------- | ------------- | ----|
+| `id` | integer | not null, primary key, index |
 | `song_id` | integer |  index, not null, foreign key |
 | `user_id` | string |  index, not null, foreign key |
  
