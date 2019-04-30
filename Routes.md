@@ -7,7 +7,7 @@ _**users**_
  * DELETE /api/session - log out
  * albums
  * GET /api/albums - returns all albums
- * GET /api/album_id/song_id - returns a song of an album
+ * GET /api/:album_id/:song_id - returns a song of an album
 
 
 _**songs**_
@@ -31,5 +31,5 @@ _**playlist_song_mapping**_
 _**artists**_
 + GET /api/artists - return artists
 + GET /api/artists/:id - return a single artist
-+ GET /api/artist_id/album_id - returns an album of an artist
-+ GET /api/artist_id/album_id/song_id - returns a song of an album of an artist
++ GET /api/:artist_id/:album_id - returns an album of an artist
++ GET /api/:artist_id/:album_id/:song_id - returns a song of an album of an artist
