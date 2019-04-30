@@ -40,6 +40,7 @@
 | `song_id` | integer |  index, not null, foreign key |
 | `user_id` | string |  index, not null, foreign key |
  
+[song_id, user_id] unique: true
 * `song_id` references the `song` table
 * `user_id` references the `user` table
 - a `favorite` belongs to a song and a user.
@@ -76,7 +77,7 @@
 | ------------- | ------------- | ----|
 | `id` | integer | not null, primary key, index |
 | `playlist_id` | integer |  index, not null, foreign key |
-| `song_id` | integer |  index, foreign key |
+| `song_id` | integer |  index, foreign key, not null |
 * `[ song_id, playlist_id] unique: true`
 * `playlist_id` references the `playlist` table
 * `song_id` references the `song` table
