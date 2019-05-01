@@ -1,12 +1,12 @@
-```javascript:
+```javascript
 {
  entities: {
     users: {
       1: {
          id: 1, 
          email: "cooldood123@gmail.com",
-         passwordDigest: 1AlkajASH1238iuow384uljdf,
-         sessionToken: Fks7jdf65oA8SDhknd304897, 
+         passwordDigest: "1AlkajASH1238iuow384uljdf",
+         sessionToken: "Fks7jdf65oA8SDhknd304897", 
          profileImgUrl: "http://google.com/images/sloth/123456"
          }
     },
