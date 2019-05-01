@@ -1,4 +1,4 @@
-```json:
+```javascript:
 {
  entities: {
     users: {
@@ -65,8 +65,13 @@
          followerId: 1
          }
     },
-    session: {
-         currentUser : username
-         }
+ },
+ session: {
+    currentUser : username
+    },
+ errors: {
+   sessionErrors : [ "Invalid Username" ]
+   playlistsErrors : [ "Can't leave playlist name blank" ]
+   }
 }
 ``` 
