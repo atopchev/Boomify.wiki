@@ -1,3 +1,7 @@
+## HTML
+GET / StaticPagesController#root
+
+## API Endpoints
 
 ### _users_
  + `GET /api/users` - returns user info
