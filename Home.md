@@ -2,6 +2,8 @@ Welcome to the Boomify wiki!
 
 ## Spotify Clone Proposal
 
+[Boomify Live](www.google.com)
+
 + [MVP List](https://github.com/atopchev/Boomify/wiki/MVP-List)
 + [Schema](https://github.com/atopchev/Boomify/wiki/Schema)
 + [Sample State](https://github.com/atopchev/Boomify/wiki/Sample-State)
