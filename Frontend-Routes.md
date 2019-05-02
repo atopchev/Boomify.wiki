@@ -19,8 +19,8 @@
 ### _main content - browse_
 | route | components |
 |---|---|
-| `/browse/tracks` | `TracksIndex`, `TracksIndexItem` |
 | `/browse/playlists` | `PlaylistIndex`, `PlaylistIndexItem` |
+| `/browse/tracks` | `TracksIndex`, `TracksIndexItem` |
 | `/browse/artists` | `ArtistIndex`, `ArtistIndexItem` |
 | `/browse/albums` | `AlbumsIndex`, `AlbumsIndexItem` |
 
