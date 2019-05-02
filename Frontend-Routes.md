@@ -19,6 +19,7 @@
 ### _main content - browse_
 | route | components |
 |---|---|
+| `/browse/featured` | `FeaturedIndex`, `PlaylistIndexItem`, `ArtistIndexItem` | ***
 | `/browse/playlists` | `PlaylistIndex`, `PlaylistIndexItem` |
 | `/browse/tracks` | `TracksIndex`, `TracksIndexItem` |
 | `/browse/artists` | `ArtistIndex`, `ArtistIndexItem` |
