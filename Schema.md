@@ -14,6 +14,13 @@
 - a `user` has many `playlists`
 - a `user` has many songs they've favorited (`favorites`)
 
+`artist`
+-
+| column name  | data type | details |
+| ------------- | ------------- | ----|
+| `id` | integer |  index, primary key, not null |
+| `name` | string | index, not null |
+| `artist_img` | string | |
 
 `songs`
 -
