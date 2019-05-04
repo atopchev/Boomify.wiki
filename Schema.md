@@ -21,6 +21,9 @@
 | `id` | integer |  index, primary key, not null |
 | `name` | string | index, not null |
 | `artist_img` | string | |
+* has many `songs` 
+* has many `albums` 
+
 
 `songs`
 -
